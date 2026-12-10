@@ -1,0 +1,6 @@
+{
+  "name": "SignalShield AI",
+  "description": "Manipulation-resistant financial intelligence and evidence verification research desk for Indian retail investors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
